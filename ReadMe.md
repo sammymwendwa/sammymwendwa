@@ -1,3 +1,4 @@
+##Hello there! I'm Samuel
 # 💫 About Me:
 👋 I am a software Developer building software with fastAPI and React <br>❤Currently interested in cloud architecture<br>🌱 Currently learning GO
 
